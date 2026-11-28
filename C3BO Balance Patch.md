@@ -55,8 +55,8 @@ Please see TechCore setup instructions on my other github project. https://githu
 
 
 ------
-# Balance changes v2.3
-Scroll to bottom of page for latest unit changes
+# Balance changes v2.4
+Scroll to bottom of page for latest unit changes log
 ```
 
 Unit (github name) - change (IG reference)     NC = no change  N = new attribute
