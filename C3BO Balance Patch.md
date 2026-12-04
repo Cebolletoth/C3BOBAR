@@ -20,8 +20,8 @@ All the recommended changes together should:
 - Filling in the roster gaps across factions.
 
 ---------
-- - Compatible with Techcore patch [Make sure that Forceloadingallunits option is On]. 
-Please see TechCore setup instructions on my other github project. (https://apm.bar/tournament/C3BO)
+- - Compatible with Techcore patch https://apm.bar/tournament/C3BO
+Please see TechCore setup instructions on my other github project. 
 ---------
 ------
 
