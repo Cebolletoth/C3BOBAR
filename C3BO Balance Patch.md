@@ -1,4 +1,4 @@
-# C3BO Balance Patch 2.4 (28/11/2026)
+# C3BO Balance Patch 2.5 (4/12/2026)
 
 Hosting site for 5O OS battletested Beyond All Reason balance suggestions to improve gameplay based on real ingame cost-performance per unit category.
 
