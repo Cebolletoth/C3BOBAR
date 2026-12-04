@@ -21,6 +21,7 @@ All the recommended changes together should:
 
 ---------
 - - Compatible with Techcore patch https://apm.bar/tournament/C3BO
+
 Please see TechCore setup instructions on my other github project. 
 ---------
 ------
