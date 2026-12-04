@@ -21,7 +21,7 @@ All the recommended changes together should:
 
 ---------
 - - Compatible with Techcore patch [Make sure that Forceloadingallunits option is On]. 
-Please see TechCore setup instructions on my other github project. https://github.com/Cebolletoth/C3BOBAR/blob/main/TechCoreBAR.md
+Please see TechCore setup instructions on my other github project. (https://apm.bar/tournament/C3BO)
 ---------
 ------
 
